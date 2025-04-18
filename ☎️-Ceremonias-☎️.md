@@ -1,3 +1,4 @@
+<div style="background-color: #f0f8ff; padding: 10px; border-radius: 8px;">
 <details>
 <summary>Sprint 0</summary>
 
@@ -32,6 +33,8 @@ Aqui las Reuniones
 
 
 </details>
+</div>
+
 
 ***
 
