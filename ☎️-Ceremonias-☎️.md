@@ -2,17 +2,33 @@
 <summary>Sprint 0</summary>
 
 <details>
-<summary> ☎️ Sprint Planning </summary>
+<summary> 💡 Sprint Planning 💡 </summary>
 
-![Caso de Uso](https://...png)
+A las Reuniones
 
 </details>
 
 <details>
-<summary> ☎️ Daily Scrum </summary>
+<summary> ⏳ Daily Scrum ⏳ </summary>
 
-![DER](https://...png)
+A las Reuniones
 
 </details>
+
+
+<details>
+<summary> 🚀 Sprint Review 🚀 </summary>
+
+A las Reuniones
+
+</details>
+
+<details>
+<summary> 🥂 Daily Scrum 🥂 </summary>
+
+A las Reuniones
+
+</details>
+
 
 </details>
