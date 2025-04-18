@@ -1,1 +1,0 @@
-![der](https://github.com/user-attachments/assets/3a88f2de-068c-4bc1-b282-c931e5667b57)
