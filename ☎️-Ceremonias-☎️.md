@@ -24,7 +24,7 @@ Aqui las Reuniones
 </details>
 
 <details>
-<summary> 🥂 Daily Scrum 🥂 </summary>
+<summary> 🥂 Sprint Retrospective 🥂 </summary>
 
 Aqui las Reuniones
 
@@ -62,7 +62,7 @@ Aqui las Reuniones
 </details>
 
 <details>
-<summary> 🥂 Daily Scrum 🥂 </summary>
+<summary> 🥂 Sprint Retrospective 🥂 </summary>
 
 Aqui las Reuniones
 
@@ -102,7 +102,7 @@ Aqui las Reuniones
 </details>
 
 <details>
-<summary> 🥂 Daily Scrum 🥂 </summary>
+<summary> 🥂 Sprint Retrospective 🥂 </summary>
 
 Aqui las Reuniones
 
