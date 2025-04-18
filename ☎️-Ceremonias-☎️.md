@@ -4,7 +4,7 @@
 
 > 🚩 Fecha de inicio: 09/04/2025     🏁 Fecha de cierre: 21/04/2025
 
-<p style="text-indent: 2em;">
+<div style="margin-left: 2em;">
 <details>
 <summary> 💡 Sprint Planning 💡 </summary>
 
