@@ -8,7 +8,7 @@
 
 - [x] 📋 Tópicos tratados:
 
-&nbsp;&nbsp; Roles definidos en el equipo:
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Roles definidos en el equipo:
 
 Scrum Master: Fernandez, Claudio Ranses
 
