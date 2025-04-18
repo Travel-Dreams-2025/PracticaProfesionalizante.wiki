@@ -1,5 +1,5 @@
 <details>
-<summary>Sprint 0/summary>
+<summary>Sprint 0</summary>
 
 <details>
 <summary> ☎️ Sprint Planning </summary>
