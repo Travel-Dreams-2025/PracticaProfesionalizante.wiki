@@ -14,25 +14,25 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 👉 1. Roles definidos en el equipo:
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - [x] Scrum Master: Fernandez, Claudio Ranses
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ▪️ Scrum Master: Fernandez, Claudio Ranses
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ✅ Development Team: Emmanuel Cantarino ▪️ Cascallares, Facundo ▪️ Soto Valenzuela, Juan Gabriel  ▪️ Ñañez, Nahir Nicolás ▪️ Navarrete, Romina ▪️ Nobiltá, Ivette Jael ▪️ Luna Dalla Lasta, Marcelo Javier 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ▪️ Development Team: Emmanuel Cantarino ▪️ Cascallares, Facundo ▪️ Soto Valenzuela, Juan Gabriel  ▪️ Ñañez, Nahir Nicolás ▪️ Navarrete, Romina ▪️ Nobiltá, Ivette Jael ▪️ Luna Dalla Lasta, Marcelo Javier 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 👉 2. Organización del Repositorio:
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ✅ Se creó la organización y repositorio en GitHub.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ▪️ Se creó la organización y repositorio en GitHub.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ✅ Se habilitó el proyecto Kanban con columnas: Backlog, To Do, In Progress, Done.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ▪️ Se habilitó el proyecto Kanban con columnas: Backlog, To Do, In Progress, Done.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ✅ Se cargó milestone "Sprint 0" con fechas correspondientes.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ▪️ Se cargó milestone "Sprint 0" con fechas correspondientes.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 👉 3. Historias de Usuario:
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ✅ Se plantearon las historias de usuario con nomenclatura y formato adecuado, asignando responsables.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ▪️ Se plantearon las historias de usuario con nomenclatura y formato adecuado, asignando responsables.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 👉 4. IEEE830:
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ✅ Se comenzó el trabajo en el documento de requisitos IEEE830.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ▪️ Se comenzó el trabajo en el documento de requisitos IEEE830.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 👉 5. Wiki:
 
@@ -40,17 +40,17 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 👉 6. Herramientas:
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ✅ Comunicación vía Discord
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ▪️ Comunicación vía Discord
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ✅ Documentación colaborativa en Google Docs
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ▪️ Documentación colaborativa en Google Docs
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 🟢 Compromisos del sprint:
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ✅ Completar y subir el IEEE830.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ▪️ Completar y subir el IEEE830.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ✅ Registrar historias de usuario con criterios de aceptación.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ▪️ Registrar historias de usuario con criterios de aceptación.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ✅ Documentar la planificación y avances en la Wiki.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ▪️ Documentar la planificación y avances en la Wiki.
 
 </details>
 
