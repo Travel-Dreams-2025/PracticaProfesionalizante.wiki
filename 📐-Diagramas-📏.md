@@ -22,5 +22,6 @@
 <details>
 <summary> 4. 📐 Diagrama Lógico </summary>
 
-![Diagrama Lógico](https://raw.githubusercontent.com/ccrrff2014/PruebasTravel/blob/3e2413a72a33fae6dd31730d1e74fbe398652160/NO%20BORRAR/04%20Diagrama%20L%C3%B3gico.png)
+![Diagrama Lógico](https://raw.githubusercontent.com/ccrrff2014/PruebasTravel/3e2413a72a33fae6dd31730d1e74fbe398652160/NO%20BORRAR/04%20Diagrama%20L%C3%B3gico.png)
+
 </details>
