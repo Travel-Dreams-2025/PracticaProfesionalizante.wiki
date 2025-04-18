@@ -1,7 +1,6 @@
 ***
 <details>
 <summary> 1. 📐 Diagrama de Caso de Uso </summary>
-
 ![Diagrama de Caso de Uso](https://github.com/ccrrff2014/PruebasTravel/blob/3e2413a72a33fae6dd31730d1e74fbe398652160/NO%20BORRAR/01%20Diagrama%20de%20Caso%20de%20Uso.png)
 </details>
 
