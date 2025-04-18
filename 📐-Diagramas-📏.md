@@ -2,8 +2,8 @@
 ***
 <details>
 <summary> 1. ### 📐 Diagrama de Caso de Uso </summary>
-![Diagrama de Caso de Uso](https://github.com/user-attachments/assets/c7875b49-7713-44e0-9a9d-1505e0cf70b9)
-
+![Diagrama de Caso de Uso](https://github.com/user-attachments/assets/c7875b49-7713-44e0-9a9d-1505e0cf70b9.png)
+![banner](https://github.com/ccrrff2014/PruebasTravel/blob/1dd38318d3e7dade2ff29665402ce1c9488d37dd/NO%20BORRAR/Wiki%20Barra02.png)
 </details>
 
 <details> 
