@@ -4,6 +4,10 @@
 
 > 🚩 Fecha de inicio: 09/04/2025     🏁 Fecha de cierre: 21/04/2025
 
+
+<details>
+<summary> 💡 Sprint Planning 💡 </summary>
+
 - [x] 🎯 Objetivo del sprint: Establecer las bases del proyecto e-commerce, incluyendo definición de roles, historias de usuario, documentación inicial, configuración de repositorio y planificación general del proyecto.
 
 - [x] 📋 Tópicos tratados:
@@ -48,10 +52,6 @@ Completar y subir el IEEE830.
 
 
 Documentar la planificación y avances en la Wiki.
-<details>
-<summary> 💡 Sprint Planning 💡 </summary>
-
-Aquí las Reuniones
 
 </details>
 
