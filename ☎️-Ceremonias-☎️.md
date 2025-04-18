@@ -5,14 +5,24 @@
 <details>
 <summary> 💡 Sprint Planning 💡 </summary>
 
-Aqui las Reuniones
+Aquí las Reuniones
 
 </details>
 
 <details>
 <summary> ⏳ Daily Scrum ⏳ </summary>
+Aquí las Reuniones, mantener el formato!!!! 
+⭐FECHA: FECHA DE REUNION AQUI
 
-Aqui las Reuniones
+⭐ Participantes: Claudio Fernandez ▪️ Emmanuel Cantarino  ▪️  ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Ñañez, Nahir Nicolás ▪️ Romina Navarrete ▪️ Nobiltá, Ivette Jael ▪️ Luna Dalla Lasta, Marcelo Javier 
+
+- [x] Tareas Completadas: Aquí las tareas Completadas
+
+- [x] Plan de Trabajo: En lo que se esta trabajando
+
+- [x] Bloqueadores: Temas en los que estamos bloqueados o no pudimos avanzar
+
+
 
 </details>
 
@@ -20,14 +30,14 @@ Aqui las Reuniones
 <details>
 <summary> 🚀 Sprint Review 🚀 </summary>
 
-Aqui las Reuniones
+Aquí las Reuniones
 
 </details>
 
 <details>
 <summary> 🥂 Sprint Retrospective 🥂 </summary>
 
-Aqui las Reuniones
+Aquí las Reuniones
 
 </details>
 
@@ -45,14 +55,14 @@ Aqui las Reuniones
 <details>
 <summary> 💡 Sprint Planning 💡 </summary>
 
-Aqui las Reuniones
+Aquí las Reuniones
 
 </details>
 
 <details>
 <summary> ⏳ Daily Scrum ⏳ </summary>
 
-Aqui las Reuniones
+Aquí las Reuniones
 
 </details>
 
@@ -60,14 +70,14 @@ Aqui las Reuniones
 <details>
 <summary> 🚀 Sprint Review 🚀 </summary>
 
-Aqui las Reuniones
+Aquí las Reuniones
 
 </details>
 
 <details>
 <summary> 🥂 Sprint Retrospective 🥂 </summary>
 
-Aqui las Reuniones
+Aquí las Reuniones
 
 </details>
 
@@ -85,14 +95,14 @@ Aqui las Reuniones
 <details>
 <summary> 💡 Sprint Planning 💡 </summary>
 
-Aqui las Reuniones
+Aquí las Reuniones
 
 </details>
 
 <details>
 <summary> ⏳ Daily Scrum ⏳ </summary>
 
-Aqui las Reuniones
+Aquí las Reuniones
 
 </details>
 
@@ -100,14 +110,14 @@ Aqui las Reuniones
 <details>
 <summary> 🚀 Sprint Review 🚀 </summary>
 
-Aqui las Reuniones
+Aquí las Reuniones
 
 </details>
 
 <details>
 <summary> 🥂 Sprint Retrospective 🥂 </summary>
 
-Aqui las Reuniones
+Aquí las Reuniones
 
 </details>
 
