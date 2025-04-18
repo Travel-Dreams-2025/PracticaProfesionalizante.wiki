@@ -44,7 +44,8 @@ Aquí las Reuniones
 
 </details>
 
-</p>
+</div>
+
 </details>
 
 
