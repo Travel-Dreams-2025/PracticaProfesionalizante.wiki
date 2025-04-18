@@ -1,1 +1,0 @@
-![Mask group (1)](https://github.com/user-attachments/assets/c7875b49-7713-44e0-9a9d-1505e0cf70b9)
