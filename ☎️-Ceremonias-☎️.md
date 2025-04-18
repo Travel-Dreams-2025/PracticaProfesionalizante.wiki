@@ -1,7 +1,9 @@
-<div style="background-color: #f0f8ff; padding: 10px; border-radius: 8px;">
+
 <details>
 <summary>Sprint 0</summary>
 
+> 🗓 Fecha de inicio: 09/04/2025
+🗓 Fecha de cierre: 21/04/2025
 <details>
 <summary> 💡 Sprint Planning 💡 </summary>
 
@@ -43,7 +45,7 @@ Aquí las Reuniones
 
 
 </details>
-</div>
+
 
 
 ***
