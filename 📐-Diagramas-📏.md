@@ -2,7 +2,7 @@
 ***
 <details>
 <summary> 1. ### 📐 Diagrama de Caso de Uso </summary>
-![Diagrama de Caso de Uso](https://github.com/user-attachments/assets/c7875b49-7713-44e0-9a9d-1505e0cf70b9.png)
+(https://github.com/user-attachments/assets/c7875b49-7713-44e0-9a9d-1505e0cf70b9.png)
 </details>
 
 <details>
