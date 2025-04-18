@@ -16,7 +16,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ✅ Scrum Master: Fernandez, Claudio Ranses
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ✅ Development Team: Emmanuel Cantarino, Cascallares Facundo, Soto Valenzuela Juan Gabriel, Ñañez Nahir Nicolás, Navarrete Romina, Nobiltá Ivette Jael, Luna Dalla Lasta Marcelo Javier
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ✅ Development Team: Emmanuel Cantarino ▪️ Cascallares, Facundo ▪️ Soto Valenzuela, Juan Gabriel  ▪️ Ñañez, Nahir Nicolás ▪️ Navarrete, Romina ▪️ Nobiltá, Ivette Jael ▪️ Luna Dalla Lasta, Marcelo Javier 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 👉 2. Organización del Repositorio:
 
