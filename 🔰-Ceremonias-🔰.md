@@ -8,6 +8,7 @@
 <details>
 <summary> 💡 Sprint Planning 💡 </summary>
 <br>
+
 🎯 Objetivo del sprint
 - [x] Establecer las bases del proyecto e-commerce, incluyendo definición de roles, historias de usuario, documentación inicial, configuración de repositorio y planificación general del proyecto.<br>
 
