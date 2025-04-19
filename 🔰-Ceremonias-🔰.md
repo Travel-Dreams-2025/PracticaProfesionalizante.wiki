@@ -15,11 +15,21 @@
 <br>
 
 🕺 Organización del Equipo:
+- [x] Definición de Integrantes del Equipo y sus Roles:<br>
+- Fernandez, Claudio {ScrumMaster}<br>
+- Cantarino, Emmanuel <br>
+- Cascallares Facundo
+- Soto Valenzuela, Juan Gabriel  <br>
+- Ñañez, Nahir Nicolás <br>
+- Romina Navarrete <br>
+- Nobiltá, Ivette Jael <br>
+- Luna Dalla Lasta, Marcelo Javier <br>
+
 - [x] Para mejor organización, se creó un Drive donde comenzamos a ingresar los datos actualizados de cada integrante (mail-GitHub), ideas de proyectos propuestos y enlaces de interés para tener en cuenta en el desarrollo del proyecto.
 - [x] Se generó encuesta en WhatsApp sobre la disponibilidad horaria para realizar la primera reunión grupal.
 - [x] Se debatió un poco sobre tecnologías de trabajo y las herramientas que se utilizarán en esta primera etapa.
 
-👁️‍🗨️ Se evaluó el Contenido y Distribución Previa de la tienda para que se adecúe al nuevo desarrollo
+👁️‍🗨️ Se evaluó el Contenido y Distribución Previa de la tienda para que se adecúe al nuevo desarrollo:
 - [x] Consideración y discusión sobre el cambio de diseño y mejora de la accesibilidad del proyecto.
 - [x] Debate sobre la estética y colores para mejorar la accesibilidad; se definieron los aspectos más relevantes de la aplicación web.
 
@@ -29,7 +39,7 @@
 - [x] Se habilitó el proyecto Kanban con columnas: Backlog, To Do, In Progress, Done.
 - [x] Revisión del Backlog: El Product Owner presenta las historias de usuario o tareas pendientes.
 - [x] Definición de objetivos del Sprint: Establecer metas claras para el sprint actual.
-- [x] Se cargó milestone "Sprint 0" con fechas correspondientes.
+- [x] Se cargó Milestone "Sprint 0" con fechas correspondientes.
 - [x] Historias de Usuario: Se plantearon las historias de usuario con nomenclaturas y formatos adecuados, asignando responsables.
 - [x] Estimación de tiempos: El equipo de desarrollo estima el esfuerzo necesario para completar cada tarea.
 - [x] Priorización: Discusión y ajuste de la prioridad de las tareas.
@@ -38,10 +48,12 @@
 📚 Se definió la Documentación del proyecto mediante:
 - [x] IEEE830: Se comenzó el trabajo en el documento de requisitos IEEE830.
 - [x] Wiki: Se definió la estructura inicial de páginas en la wiki (roles, ceremonias, documentación).
+- [x] Readme.md
 
 👀Revisión del Plan:
 - [x] Confirmar que todos estén alineados con el plan de acción.
-- [x] A modo de prevencion, se identificaron posibles riesgos, bloqueadores y estrategias para mitigarlos.
+- [x] A modo de prevención, se identificaron posibles riesgos, bloqueadores y estrategias para mitigarlos.
+- [x] Lo establecido en esta Ceremonia Planning esta sujeto a sugerencias de modificación durante el sprint.
 </details>
 
 <details>
@@ -49,7 +61,7 @@
 Aquí las Reuniones, mantener el formato!!!! 
 ⭐FECHA: FECHA DE REUNION AQUI
 
-⭐ Participantes: Claudio Fernandez ▪️ Emmanuel Cantarino  ▪️  ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Ñañez, Nahir Nicolás ▪️ Romina Navarrete ▪️ Nobiltá, Ivette Jael ▪️ Luna Dalla Lasta, Marcelo Javier 
+⭐ Participantes: Fernandez, Claudio // Cantarino, Emmanuel // Cascallares Facundo // Soto Valenzuela, Juan Gabriel // Ñañez, Nahir Nicolás // Romina Navarrete // Nobiltá, Ivette Jael // Luna Dalla Lasta, Marcelo Javier
 
 - [x] Tareas Completadas: Aquí las tareas Completadas
 
