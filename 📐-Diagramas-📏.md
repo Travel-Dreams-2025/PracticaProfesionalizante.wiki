@@ -29,8 +29,8 @@
 <details>
 <summary> 5. 📐 Mapa de Sitio WEB </summary>
 
-![image]
-(https://github.com/user-attachments/assets/b3615d96-97d9-4a3d-8ea7-a4c91df29f70)
+![Mapa_de_sitio_WEB](https://github.com/user-attachments/assets/85f72144-a4da-48b9-a8eb-695c8696006c)
+
 </details>
 
 
