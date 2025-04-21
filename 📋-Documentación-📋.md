@@ -7,6 +7,6 @@ Incluye propósito, alcance, definiciones, requisitos funcionales y no funcional
 
 <br>
 
-[![Abrir Documento IEEE830](https://img.shields.io/badge/Documento-IEEE830-blue)](https://docs.google.com/document/d/12JEgEitFwE7e23GaQKpg4LyeacvsFQxhGzptJUUEguE/edit?usp=sharing)
+[![Abrir Documento IEEE830](https://img.shields.io/badge/Documento-IEEE830-blue)](https://docs.google.com/document/d/1fM72koXd1Uwd1pSy5JCEut-ZhliIY3n8/edit?usp=sharing&ouid=101068213612762199208&rtpof=true&sd=true)
 
 </div>
