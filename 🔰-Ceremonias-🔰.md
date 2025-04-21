@@ -1,6 +1,6 @@
 
 <details>
-<summary>Sprint 0</summary>
+<summary>⏱️ Sprint 0 ⏱️</summary>
 
 > 🚩 Fecha de inicio: 09/04/2025     🏁 Fecha de cierre: 21/04/2025
 
@@ -98,7 +98,7 @@ Aquí las Reuniones
 
 
 <details>
-<summary>Sprint 1</summary>
+<summary>⏱️ Sprint 1 ⏱️</summary>
 
 <details>
 <summary> 💡 Sprint Planning 💡 </summary>
@@ -138,7 +138,7 @@ Aquí las Reuniones
 
 
 <details>
-<summary>Sprint 2</summary>
+<summary>⏱️ Sprint 2 ⏱️</summary>
 
 <details>
 <summary> 💡 Sprint Planning 💡 </summary>
