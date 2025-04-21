@@ -8,7 +8,8 @@
 <details>
 <summary> 2. 📐 Diagrama DER en MySQL Workbench </summary>
 
-![Diagrama DER en MySQL Workbench](https://raw.githubusercontent.com/ccrrff2014/PruebasTravel/3e2413a72a33fae6dd31730d1e74fbe398652160/NO%20BORRAR/02%20Diagrama%20DER%20en%20MySQL%20Workbench.png)
+![Diagrama DER en MySQL Workbench]
+![02 Diagrama DER en MySQL Workbench](https://github.com/user-attachments/assets/726eb3cd-682d-43c0-805e-bde48aa1e17f)
 
 </details>
 
