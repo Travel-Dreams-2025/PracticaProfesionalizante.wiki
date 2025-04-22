@@ -9,7 +9,7 @@
 <summary> 2. 📐 Diagrama DER en MySQL Workbench </summary>
 
 ![Diagrama DER en MySQL Workbench]
-![02 Diagrama DER en MySQL Workbench](https://github.com/user-attachments/assets/726eb3cd-682d-43c0-805e-bde48aa1e17f)
+(https://github.com/user-attachments/assets/726eb3cd-682d-43c0-805e-bde48aa1e17f)
 
 </details>
 
