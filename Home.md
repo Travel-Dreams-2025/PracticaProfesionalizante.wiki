@@ -1,11 +1,11 @@
-![banner](https://github.com/ccrrff2014/PruebasTravel/blob/8bf83e539b2d4d9bd06f2740e679fc9a92c0b2d9/NO%20BORRAR/Wiki%20Barra01b.png)
+![banner](https://github.com/ccrrff2014/PruebasTravel/blob/4424cd3afedf44703a31b2af1cf3d60aed2f4b43/NO%20BORRAR/Wiki%20e%20IEEE%202025/01%20Wiki%20-%20Header.png)
 
 ##  PROYECTO Travel Dreams | Proyecto integrador del módulo Proyecto Integrador - TSDWAD - Cohorte 2023.
 *  Definición del proyecto:
 Ofrecer una App. Web, donde se encuentren paquetes de viajes, con una galería de imágenes detallando destino y precio, en el que los clientes puedan logearse con su usuario y realizar compras mediante el carrito de compras, eligiendo el método de pago. El administrador del sitio, debe poder ingresar para agregar, actualizar y eliminar los elementos ofrecidos en la misma.
 
 ***
-![banner](https://github.com/ccrrff2014/PruebasTravel/blob/1dd38318d3e7dade2ff29665402ce1c9488d37dd/NO%20BORRAR/Wiki%20Barra02.png)
+![banner](https://github.com/ccrrff2014/PruebasTravel/blob/affcdeeda634a86336ec6658955f70e3d66b8be6/NO%20BORRAR/Wiki%20e%20IEEE%202025/02%20Wiki%20-%20Integrantes-.png)
 
 * Cantarino, Emmanuel.  
 * Cascallares, Facundo.  
