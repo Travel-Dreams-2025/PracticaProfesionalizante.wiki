@@ -60,7 +60,7 @@
 <summary> ⏳ Daily Scrum ⏳ </summary>
 ⭐ 09/04/2025 ⇛ Participantes: Fernandez, Claudio // Cantarino, Emmanuel // Cascallares Facundo // Soto Valenzuela, Juan Gabriel // Ñañez, Nahir Nicolás // Romina Navarrete // Nobiltá, Ivette Jael // Luna Dalla Lasta, Marcelo Javier
 
-- [x] Tareas Completadas: Organizacion y Repositorios ya creados
+- [x] Tareas Completadas: Organización y Repositorios ya creados.
 - [x] Plan de Trabajo: Análisis de requerimientos funcionales. Continuamos la carga de historias de usuario. Continuamos el trabajo de documentación en la Wiki. Continuamos el trabajo de documentación en el IEEE. Continuamos la edición del archivo README.md del proyecto.
 - [x] Bloqueadores: 👍
 
