@@ -17,7 +17,7 @@
 <details>
 <summary> 3. 📐 Diagrama Entidad Relación DER </summary>
 
-![Diagrama Entidad Relación DER]https://raw.githubusercontent.com/ccrrff2014/PruebasTravel/3e2413a72a33fae6dd31730d1e74fbe398652160/NO%20BORRAR/03%20Diagrama%20Entidad%20Relaci%C3%B3n%20DER.png)
+https://raw.githubusercontent.com/ccrrff2014/PruebasTravel/3e2413a72a33fae6dd31730d1e74fbe398652160/NO%20BORRAR/03%20Diagrama%20Entidad%20Relaci%C3%B3n%20DER.png)
 
 </details>
 
