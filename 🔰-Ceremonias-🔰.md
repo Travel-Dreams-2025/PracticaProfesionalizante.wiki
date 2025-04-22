@@ -58,16 +58,11 @@
 
 <details>
 <summary> ⏳ Daily Scrum ⏳ </summary>
-Aquí las Reuniones, mantener el formato!!!! 
-⭐FECHA: FECHA DE REUNION AQUI
+⭐ 09/04/2025 ⇛ Participantes: Fernandez, Claudio // Cantarino, Emmanuel // Cascallares Facundo // Soto Valenzuela, Juan Gabriel // Ñañez, Nahir Nicolás // Romina Navarrete // Nobiltá, Ivette Jael // Luna Dalla Lasta, Marcelo Javier
 
-⭐ Participantes: Fernandez, Claudio // Cantarino, Emmanuel // Cascallares Facundo // Soto Valenzuela, Juan Gabriel // Ñañez, Nahir Nicolás // Romina Navarrete // Nobiltá, Ivette Jael // Luna Dalla Lasta, Marcelo Javier
-
-- [x] Tareas Completadas: Aquí las tareas Completadas
-
-- [x] Plan de Trabajo: En lo que se esta trabajando
-
-- [x] Bloqueadores: Temas en los que estamos bloqueados o no pudimos avanzar
+- [x] Tareas Completadas: Organizacion y Repositorios ya creados
+- [x] Plan de Trabajo: Análisis de requerimientos funcionales. Continuamos la carga de historias de usuario. Continuamos el trabajo de documentación en la Wiki. Continuamos el trabajo de documentación en el IEEE. Continuamos la edición del archivo README.md del proyecto.
+- [x] Bloqueadores: 👍
 
 
 
