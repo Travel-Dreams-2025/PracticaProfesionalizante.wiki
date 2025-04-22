@@ -84,14 +84,23 @@
 <details>
 <summary> 🚀 Sprint Review 🚀 </summary>
 
-Aquí las Reuniones
+<u> *NOTA</u>:* Sabemos que durante la ceremonia Sprint Review se debe presentar el trabajo completado durante el sprint al propietario del producto y a otros interesados. Se discuten los elementos completados y se obtiene retroalimentación para futuras iteraciones, entendemos que este proceso estaría representado en la propia devolución del sprint y las pertinentes rubricas, por lo tanto aun en esta ceremonia continuamos realizando correcciones para mejorar nuestro proyecto.
+
+⭐ 21/04/2025 ⇛ Participantes: Fernandez, Claudio // Cantarino, Emmanuel // Cascallares Facundo // Soto Valenzuela, Juan Gabriel // Ñañez, Nahir Nicolás // Romina Navarrete // Nobiltá, Ivette Jael // Luna Dalla Lasta, Marcelo Javier
+
+Corrección y detalle de Historias de Usuarios seleccionadas, se agregaron detalles de las TK en el Tablero Kanban donde detallamos también algunos trabajos necesarios para el inicio/avance del proyecto.
 
 </details>
 
 <details>
 <summary> 🥂 Sprint Retrospective 🥂 </summary>
 
-Aquí las Reuniones
+⭐ 22/04/2025 ⇛ Participantes: Fernandez, Claudio // Cantarino, Emmanuel // Cascallares Facundo // Soto Valenzuela, Juan Gabriel // Ñañez, Nahir Nicolás // Romina Navarrete // Nobiltá, Ivette Jael // Luna Dalla Lasta, Marcelo Javier
+
+Adjuntamos el enlace al Tablero de Ideas para la Retrospectiva, donde hemos recopilado nuestro análisis retrospectivo del último sprint.
+
+[💡 Idea Boardz 💡](https://ideaboardz.com/for/Retrospectiva/5286168)
+
 
 </details>
 
