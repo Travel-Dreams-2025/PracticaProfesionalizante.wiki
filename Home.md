@@ -10,11 +10,8 @@ Ofrecer una App. Web, donde se encuentren paquetes de viajes, con una galería d
 * Cantarino, Emmanuel.  
 * Cascallares, Facundo.  
 * Fernandez, Claudio Ranses.
-* Navarrete, Romina Gabriela.   
 * Soto Valenzuela, Juan Gabriel. 
-* Marcelo Javier Luna Dalla Lasta
-* Nobiltá Ivette Jael
-* Ñañez Nahir Nicolás
+
 
 
 ![banner](https://github.com/ccrrff2014/PruebasTravel/blob/c05475629ae1f09bb42edd0cfd9ec40ee6230f7a/NO%20BORRAR/Wiki%20Barra03%20-%20Repo.png)
