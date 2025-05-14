@@ -165,7 +165,23 @@ Adjuntamos el enlace al Tablero de Ideas para la Retrospectiva, donde hemos reco
 <details>
 <summary> ⏳ Daily Scrum ⏳ </summary>
 
-Aquí las Reuniones
+⭐ 24/04/2025 ⇛ Participantes: Fernandez, Claudio // Cantarino, Emmanuel // Cascallares Facundo // Soto Valenzuela, Juan Gabriel.
+
+- [x] Tareas Completadas: Se avanzó con el diseño del formulario de creación y edición de paquetes turísticos. Se comenzó con la integración del backend para el CRUD.
+- [x] Plan de Trabajo: Continuar con la validación de campos obligatorios en los formularios y asegurar que los datos se almacenen correctamente en la base de datos.
+- [x] Bloqueadores: Se identificaron problemas al reflejar los cambios en el frontend después de realizar modificaciones desde el backend.
+
+⭐ 27/04/2025 ⇛ Participantes: Fernandez, Claudio // Cantarino, Emmanuel // Cascallares Facundo // Soto Valenzuela, Juan Gabriel.
+
+- [x] Tareas Completadas: Se finalizó la creación de modelos y estructuras de datos. Se avanzó con la configuración de la base de datos para paquetes.
+- [x] Plan de Trabajo: Continuar con la implementación de los endpoints de la API para completar el CRUD.
+- [x] Bloqueadores: 👍
+
+⭐ 30/04/2025 ⇛ Participantes: Fernandez, Claudio // Cantarino, Emmanuel // Cascallares Facundo // Soto Valenzuela, Juan Gabriel.
+
+- [x] Tareas Completadas: Se implementó la validación de formularios con mensajes claros y se creó el componente de políticas de privacidad.
+- [x] Plan de Trabajo: Incorporar botón de registro en el frontend y revisar la funcionalidad de arrepentimiento.
+- [x] Bloqueadores: Aún falta definir con precisión el comportamiento esperado del botón de arrepentimiento desde backend.
 
 </details>
 
