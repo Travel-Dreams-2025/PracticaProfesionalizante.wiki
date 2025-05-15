@@ -1,7 +1,7 @@
 <details>
 <summary> 1. 📐 Diagrama de Caso de Uso </summary>
 
-![Diagrama de Caso de Uso](https://raw.githubusercontent.com/ccrrff2014/PruebasTravel/3e2413a72a33fae6dd31730d1e74fbe398652160/NO%20BORRAR/01%20Diagrama%20de%20Caso%20de%20Uso.png)
+![Diagrama de Caso de Uso](https://github.com/ccrrff2014/Img/blob/13a712f160ed830978d183fb570a22fe8fe94b4a/Diagramas/01%20Diagrama%20de%20Caso%20de%20Uso.png)
 
 </details>
 
@@ -9,7 +9,7 @@
 <summary> 2. 📐 Diagrama DER en MySQL Workbench </summary>
 
 
-![image](https://github.com/user-attachments/assets/675911a4-4181-4001-8b8b-8ad4c70c26c8)
+![image](https://github.com/ccrrff2014/Img/blob/13a712f160ed830978d183fb570a22fe8fe94b4a/Diagramas/02%20Diagrama%20DER%20en%20MySQL%20Workbench.png)
 
 
 </details>
@@ -17,7 +17,7 @@
 <details>
 <summary> 3. 📐 Diagrama Entidad Relación DER </summary>
 
-![image](https://github.com/user-attachments/assets/a883d806-a10d-4894-ba6b-dd8e7009b8f0)
+![image](https://github.com/ccrrff2014/Img/blob/13a712f160ed830978d183fb570a22fe8fe94b4a/Diagramas/03%20Diagrama%20Entidad%20Relaci%C3%B3n%20DER.png)
 
 
 </details>
@@ -25,14 +25,14 @@
 <details>
 <summary> 4. 📐 Diagrama Lógico </summary>
 
-![Diagrama Lógico](https://raw.githubusercontent.com/ccrrff2014/PruebasTravel/3e2413a72a33fae6dd31730d1e74fbe398652160/NO%20BORRAR/04%20Diagrama%20L%C3%B3gico.png)
+![Diagrama Lógico](https://github.com/ccrrff2014/Img/blob/13a712f160ed830978d183fb570a22fe8fe94b4a/Diagramas/04%20Diagrama%20L%C3%B3gico.png)
 
 </details>
 
 <details>
 <summary> 5. 📐 Mapa de Sitio WEB </summary>
 
-![Mapa_de_sitio_WEB](https://github.com/user-attachments/assets/85f72144-a4da-48b9-a8eb-695c8696006c)
+![Mapa_de_sitio_WEB](https://github.com/ccrrff2014/Img/blob/13a712f160ed830978d183fb570a22fe8fe94b4a/Diagramas/05%20Mapa%20de%20Sitio%20WEB.png)
 
 </details>
 
