@@ -201,20 +201,32 @@ Adjuntamos el enlace al Tablero de Ideas para la Retrospectiva, donde hemos reco
 - [x] Plan de Trabajo: Finalizar la limpieza del formulario de contacto y cerrar las tareas pendientes para el sprint.
 - [x] Bloqueadores: 
  
+⭐ 11/05/2025 ⇛ Participantes: Fernandez, Claudio // Cantarino, Emmanuel // Cascallares Facundo // Soto Valenzuela, Juan Gabriel.
+
+- [x] Tareas Completadas: Se cerraron las tareas relacionadas al CRUD de paquetes y productos. Se hizo una última revisión del funcionamiento del carrito.
+- [x] Plan de Trabajo: Preparar la presentación de cierre de sprint y dejar documentadas las tareas finales en la wiki.
+- [x] Bloqueadores: 👍
+
 </details>
 
 
 <details>
 <summary> 🚀 Sprint Review 🚀 </summary>
 
-Aquí las Reuniones
+⭐ 15/05/2025 ⇛ Participantes: Fernandez, Claudio // Cantarino, Emmanuel // Cascallares Facundo // Soto Valenzuela, Juan Gabriel.
+
+<u> NOTA</u>: Entendemos que durante la ceremonia Sprint Review se debe presentar el trabajo completado durante el sprint al propietario del producto y a otros interesados. Se discuten los elementos completados y se obtiene retroalimentación para futuras iteraciones.
 
 </details>
 
 <details>
 <summary> 🥂 Sprint Retrospective 🥂 </summary>
 
-Aquí las Reuniones
+⭐ 15/05/2025 ⇛ Participantes: Fernandez, Claudio // Cantarino, Emmanuel // Cascallares Facundo // Soto Valenzuela, Juan Gabriel.
+
+Adjuntamos el enlace al Tablero de Ideas para la Retrospectiva, donde hemos recopilado nuestro análisis retrospectivo del último sprint.
+
+[💡 Idea Boardz 💡]( https://ideaboardz.com/for/Retrospectiva%20de%20Sprint%202/5286923)
 
 </details>
 
