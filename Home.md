@@ -13,9 +13,10 @@ Ofrecer una App. Web, donde se encuentren paquetes de viajes, con una galería d
 * Soto Valenzuela, Juan Gabriel. 
 
 ![banner](https://github.com/ccrrff2014/Pruebas-Travel/blob/ce197f3bd253a244d8095d79a48e703fb488643c/NO%20BORRAR/Wiki%20e%20IEEE%202025/07%20Membrete%20Mapa.png)
-![banner](https://github.com/ccrrff2014/Pruebas-Travel/blob/ce197f3bd253a244d8095d79a48e703fb488643c/NO%20BORRAR/Wiki%20e%20IEEE%202025/08%20Mapa%20del%20Repo.png)
 
-![banner](https://github.com/ccrrff2014/PruebasTravel/blob/c05475629ae1f09bb42edd0cfd9ec40ee6230f7a/NO%20BORRAR/Wiki%20Barra03%20-%20Repo.png)
+![banner](https://github.com/ccrrff2014/Pruebas-Travel/blob/1261c6fd4ae2da3e44fc7739b405e10eb771eecc/NO%20BORRAR/Wiki%20e%20IEEE%202025/11%20Mapa.png)
+[![banner](https://github.com/ccrrff2014/Pruebas-Travel/blob/512ce2cc3aff98b62e952a755e297339b9c5dc28/NO%20BORRAR/Wiki%20e%20IEEE%202025/06b%20Wiki%20-%20Enlace%20a%20Org.png)](https://github.com/Travel-Dreams-2025)
+
 [ISPC - TravelDreams -](https://github.com/Travel-Dreams-2025)
 
 ***
