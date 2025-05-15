@@ -1,4 +1,4 @@
 ***
-![footer](https://github.com/ccrrff2014/Img/blob/e13d880c4f9d50b7684f1f4eb43c613c7ccf5c12/Wiki/08%20Wiki%20-%20Footer%20(Comun%20a%20todo).png)
+![footer](https://github.com/ccrrff2014/Img/blob/858b85d5978e5c7be04cf434fdaa9a98be663dac/Wiki/08a%20Wiki%20-%20Footer%20Comun%20a%20todo.png)
 
 ***
