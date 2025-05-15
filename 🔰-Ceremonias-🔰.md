@@ -183,6 +183,24 @@ Adjuntamos el enlace al Tablero de Ideas para la Retrospectiva, donde hemos reco
 - [x] Plan de Trabajo: Incorporar botón de registro en el frontend y revisar la funcionalidad de arrepentimiento.
 - [x] Bloqueadores: Aún falta definir con precisión el comportamiento esperado del botón de arrepentimiento desde backend.
 
+⭐ 02/05/2025 ⇛ Participantes: Fernandez, Claudio // Cantarino, Emmanuel // Cascallares Facundo // Soto Valenzuela, Juan Gabriel.
+
+- [x] Tareas Completadas: Se completó la funcionalidad para mostrar información del usuario logueado en el dashboard. Se mejoró el footer incluyendo email de contacto.
+- [x] Plan de Trabajo: Probar funcionalidad de agregar y disminuir cantidad dentro del carrito.
+- [x] Bloqueadores: 👍
+
+⭐ 05/05/2025 ⇛ Participantes: Fernandez, Claudio // Cantarino, Emmanuel // Cascallares Facundo // Soto Valenzuela, Juan Gabriel.
+
+- [x] Tareas Completadas: Se trabajó en la documentación de ciberseguridad y en la confirmación previa a la eliminación de un paquete.
+- [x] Plan de Trabajo: Verificar que los mensajes de operación estén siendo mostrados correctamente.
+- [x] Bloqueadores: El botón de arrepentimiento aún no se visualiza correctamente en ciertas resoluciones de pantalla.
+
+⭐ 08/05/2025 ⇛ Participantes: Fernandez, Claudio // Cantarino, Emmanuel // Cascallares Facundo // Soto Valenzuela, Juan Gabriel.
+
+- [x] Tareas Completadas: Se probó la funcionalidad de comprar y se hicieron ajustes al sistema de login con token.
+- [x] Plan de Trabajo: Finalizar la limpieza del formulario de contacto y cerrar las tareas pendientes para el sprint.
+- [x] Bloqueadores: 
+ 
 </details>
 
 
