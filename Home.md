@@ -13,7 +13,8 @@ Ofrecer una App. Web, donde se encuentren paquetes de viajes, con una galería d
 * Soto Valenzuela, Juan Gabriel. 
 
 ![membretemapa](https://drive.google.com/uc?export=view&id=1JOYs29xa6m-jiKdTtEpuhy6R10_G4j5b)
-![mapa](https://drive.google.com/uc?export=view&id=1x3G-duUUNk5fpTrg_MIT2LTMPqPPHnWS)
+![mapa](https://drive.google.com/uc?export=view&id=1bOTJvko70ljduZPIOvz05lTwIMtJJfTg)
+
 
 
 
