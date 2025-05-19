@@ -1,4 +1,4 @@
-![Descripción de la imagen](https://github.com/ccrrff2014/Img/blob/e13d880c4f9d50b7684f1f4eb43c613c7ccf5c12/Wiki/07%20Wiki%20Documentacion%20-%20IEEE.png)
+![Descripción de la imagen](https://drive.google.com/uc?export=view&id=1EpE1xLjpWCzh9D7StslRQcMc3tUMQ_m3)
 
 
 📄 Este documento contiene la especificación formal de requisitos basada en el estándar IEEE 830.
