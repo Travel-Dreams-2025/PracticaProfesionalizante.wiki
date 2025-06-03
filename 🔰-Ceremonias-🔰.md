@@ -115,7 +115,9 @@ Adjuntamos el enlace al Tablero de Ideas para la Retrospectiva, donde hemos reco
 
 <details>
 <summary>⏱️ Sprint 1 ⏱️</summary>
+
 > 🚩 Fecha de inicio: 22/04/2025     🏁 Fecha de cierre: 14/05/2025
+
 <details>
 <summary> 💡 Sprint Planning 💡 </summary>
 
@@ -240,7 +242,9 @@ Adjuntamos el enlace al Tablero de Ideas para la Retrospectiva, donde hemos reco
 
 <details>
 <summary>⏱️ Sprint 2 ⏱️</summary>
+
 > 🚩 Fecha de inicio: 14/05/2025     🏁 Fecha de cierre: 04/06/2025
+
 <details>
 <summary> 💡 Sprint Planning 💡 </summary>
 
