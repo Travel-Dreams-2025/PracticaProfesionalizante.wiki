@@ -4,7 +4,7 @@
 
 ---
 
-**📄 Documento Completo del Proyecto:** [Visualizar Documentación](TU_LINK_PUBLICO_PARA_VISUALIZAR_DOCUMENTOS_ONLINE)
+**📄 Documento Completo del Proyecto:** [Visualizar Documentación](https://drive.google.com/drive/folders/1cUBVxyFU5PV-P-FjEoVF9DfKooJiLEOS)
 
 ---
 
