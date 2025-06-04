@@ -294,6 +294,11 @@ Adjuntamos el enlace al Tablero de Ideas para la Retrospectiva, donde hemos reco
 <details>
 <summary> ⏳ Daily Scrum ⏳ </summary>
 
+⭐ 14/05/2025 ⇛ Participantes: Fernandez, Claudio // Cantarino, Emmanuel // Cascallares Facundo // Soto Valenzuela, Juan Gabriel.
+- [x] Tareas Completadas: Se agregó botón de arrepentimiento en la pantalla de registro. Se corrigió la navegación del perfil.
+- [x] Plan de Trabajo: Iniciar implementación del acceso al carrito desde cualquier página. Seguir ajustes del NavigatorDrawer.
+- [x] Bloqueadores: 👍
+
 ⭐ 17/05/2025 ⇛ Participantes: Fernandez, Claudio // Cantarino, Emmanuel // Cascallares Facundo // Soto Valenzuela, Juan Gabriel.
 - [x] Tareas Completadas: Se avanzó con el fragment del carrito y se implementó su modelo de datos.
 - [x] Plan de Trabajo: Seguir con vinculación del carrito al menú desplegable y preparar la lógica de modificar/eliminar productos.
