@@ -314,6 +314,15 @@ Adjuntamos el enlace al Tablero de Ideas para la Retrospectiva, donde hemos reco
 - [x] Plan de Trabajo: Mejorar la navegación entre el login, perfil y carrito. Revisión de los end points de destinos.
 - [x] Bloqueadores: Algunos endpoints están devolviendo datos incompletos, hay que revisar el servicio.
 
+⭐ 25/05/2025 ⇛ Participantes: Fernandez, Claudio // Cantarino, Emmanuel // Cascallares Facundo // Soto Valenzuela, Juan Gabriel.
+- [x] Tareas Completadas: Se implementó el adaptador del carrito y se realizaron pruebas en el Fragment Destinos.
+- [x] Plan de Trabajo: Realizar testeo de casos de uso básicos y validación de la actualización del perfil.
+- [x] Bloqueadores: 👍
+
+⭐ 28/05/2025 ⇛ Participantes: Fernandez, Claudio // Cantarino, Emmanuel // Cascallares Facundo // Soto Valenzuela, Juan Gabriel.
+- [x] Tareas Completadas: Se actualizó correctamente el perfil activity y se integraron los nuevos ítems del menú.
+- [x] Plan de Trabajo: Validar la integración completa de la pasarela de pago y asegurar correcto comportamiento de los cupos.
+- [x] Bloqueadores: Incertidumbre con las credenciales de prueba de Mercado Pago, falta confirmación del equipo.
 
 
 </details>
