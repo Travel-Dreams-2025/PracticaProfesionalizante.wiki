@@ -294,7 +294,22 @@ Adjuntamos el enlace al Tablero de Ideas para la Retrospectiva, donde hemos reco
 <details>
 <summary> ⏳ Daily Scrum ⏳ </summary>
 
-Aquí las Reuniones
+⭐ 17/05/2025 ⇛ Participantes: Fernandez, Claudio // Cantarino, Emmanuel // Cascallares Facundo // Soto Valenzuela, Juan Gabriel.
+- [x] Tareas Completadas: Se avanzó con el fragment del carrito y se implementó su modelo de datos.
+- [x] Plan de Trabajo: Seguir con vinculación del carrito al menú desplegable y preparar la lógica de modificar/eliminar productos.
+- [x] Bloqueadores: Problemas y errores en el carrito.
+
+⭐ 20/05/2025 ⇛ Participantes: Fernandez, Claudio // Cantarino, Emmanuel // Cascallares Facundo // Soto Valenzuela, Juan Gabriel.
+- [x] Tareas Completadas: Se muestra fecha de salida de los paquetes turísticos en la galería y detalle.
+- [x] Plan de Trabajo: Trabajar en la visualización de cupos restantes y lógica para detectar cuando hay pocos.
+- [x] Bloqueadores: 👍
+
+⭐ 23/05/2025 ⇛ Participantes: Fernandez, Claudio // Cantarino, Emmanuel // Cascallares Facundo // Soto Valenzuela, Juan Gabriel.
+- [x] Tareas Completadas: Se agregó aviso de "Sold Out" en destinos sin cupos y el diseño del nuevo menú adicional.
+- [x] Plan de Trabajo: Mejorar la navegación entre el login, perfil y carrito. Revisión de los end points de destinos.
+- [x] Bloqueadores: Algunos endpoints están devolviendo datos incompletos, hay que revisar el servicio.
+
+
 
 </details>
 
