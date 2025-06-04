@@ -324,6 +324,11 @@ Adjuntamos el enlace al Tablero de Ideas para la Retrospectiva, donde hemos reco
 - [x] Plan de Trabajo: Validar la integración completa de la pasarela de pago y asegurar correcto comportamiento de los cupos.
 - [x] Bloqueadores: Incertidumbre con las credenciales de prueba de Mercado Pago, falta confirmación del equipo.
 
+⭐ 03/06/2025 ⇛ Participantes: Fernandez, Claudio // Cantarino, Emmanuel // Cascallares Facundo // Soto Valenzuela, Juan Gabriel.
+- [x] Tareas Completadas: Los endpoints de registro y destinos fueron corregidos.
+- [x] Plan de Trabajo: Documentar toda la implementación realizada en la Wiki. 
+- [x] Bloqueadores: 👍
+
 
 </details>
 
@@ -331,14 +336,18 @@ Adjuntamos el enlace al Tablero de Ideas para la Retrospectiva, donde hemos reco
 <details>
 <summary> 🚀 Sprint Review 🚀 </summary>
 
-Aquí las Reuniones
+⭐ 06/06/2025 ⇛ Participantes: Fernandez, Claudio // Cantarino, Emmanuel // Cascallares Facundo // Soto Valenzuela, Juan Gabriel.
+NOTA: Entendemos que durante la ceremonia Sprint Review se debe presentar el trabajo completado durante el sprint al propietario del producto y a otros interesados. Se discuten los elementos completados y se obtiene retroalimentación para futuras iteraciones.
+
 
 </details>
 
 <details>
 <summary> 🥂 Sprint Retrospective 🥂 </summary>
 
-Aquí las Reuniones
+⭐ 06/06/2025 ⇛ Participantes: Fernandez, Claudio // Cantarino, Emmanuel // Cascallares Facundo // Soto Valenzuela, Juan Gabriel.
+Adjuntamos el enlace al Tablero de Ideas para la Retrospectiva, donde hemos recopilado nuestro análisis retrospectivo del último sprint.
+[💡 Idea Boardz 💡](https://ideaboardz.com/for/Retrospectiva%20de%20Sprint%202/5286923)
 
 </details>
 
