@@ -5,7 +5,7 @@
 A continuación detallamos en el siguiente documento, los distintos casos de prueba para la aplicación de Travel Dreams en los diferentes escenarios de uso.
 Los mismos se irán actualizando en el transcurso de los sprints.
 
-Aca Documento de excel (en proceso)
+https://docs.google.com/spreadsheets/d/1T6kOXZLAI54fGvS5t7c8b9jy079i1wFv/edit?usp=sharing&ouid=101068213612762199208&rtpof=true&sd=true
 
 ***
 ![banner](https://github.com/ccrrff2014/PruebasTravel/blob/affcdeeda634a86336ec6658955f70e3d66b8be6/NO%20BORRAR/Wiki%20e%20IEEE%202025/02%20Wiki%20-%20Integrantes-.png)
