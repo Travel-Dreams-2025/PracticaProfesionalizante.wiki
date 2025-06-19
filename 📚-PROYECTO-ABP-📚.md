@@ -11,3 +11,7 @@
 **▶️ Video del Proyecto (Elevator Pitch):** [Ver Video Aquí](https://www.youtube.com/watch?v=6QWYPwRB9Qw)
 
 ---
+
+**Poster (https://drive.google.com/drive/folders/12KzVe5akV5ucGcu8FKqoTHsnSk09uyS4)
+
+---
