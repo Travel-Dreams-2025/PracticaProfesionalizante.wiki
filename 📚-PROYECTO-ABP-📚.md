@@ -12,6 +12,6 @@
 
 ---
 
-**Poster (https://drive.google.com/drive/folders/12KzVe5akV5ucGcu8FKqoTHsnSk09uyS4)
+**Poster (https://drive.google.com/file/d/1PK4gCD9f4EPyBoEz0sn00fG3w4hNDfPt/view?usp=sharing)
 
 ---
