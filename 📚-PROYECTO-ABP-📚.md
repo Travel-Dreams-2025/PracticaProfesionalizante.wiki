@@ -1,4 +1,4 @@
-# ✨ PROYECTO ABP - 
+# ✨ PROYECTO ABP
 
 > Este espacio está dedicado a la documentación oficial de nuestro proyecto ABP.
 
@@ -12,6 +12,4 @@
 
 ---
 
-**Poster (https://drive.google.com/file/d/1PK4gCD9f4EPyBoEz0sn00fG3w4hNDfPt/view?usp=sharing)
-
----
+**📊 Póster del Proyecto:** [Ver Póster Aquí](https://drive.google.com/file/d/1PK4gCD9f4EPyBoEz0sn00fG3w4hNDfPt/view?usp=sharing)
